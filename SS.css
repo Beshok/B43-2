@@ -7,15 +7,15 @@ position: sticky;
   z-index: 1000;
 }
 
-.Gred{
+/* .Gred{
  background: -webkit-linear-gradient(147deg,aqua,#000067);                         
  background: linear-gradient(147deg,aqua,#000067);
-}
+} */
 
 .Shapka_V{
     padding-left: 950px;
     margin-inline: auto;
-  background-image: url("/Html/images/И.jpg");
+  background-image: url("/images/И.jpg");
   background-size: cover; 
   background-repeat: no-repeat;
 }
@@ -64,20 +64,6 @@ position: sticky;
     color: aliceblue;
 }
 
-.hero{
-    padding-block:90px;
-    /* background-color: rgb(50, 50, 50); */
-    text-align: center;
-    background-image: url(Html/images/SW.jpg);
-}
-
-.hero_text{
-    color: #FFF8E7;
-    letter-spacing: 0.20px;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
 .cc{
     text-decoration: none;
      color: indigo;
@@ -122,43 +108,11 @@ position: sticky;
     letter-spacing: 0.20px;
 }
 
-
-.block3{
-    /* background-color: rgb(50, 50, 50); */
-    padding-top: 90px;
-}
-
 .block3_Text{
     text-align: center;
     color: #FFF8E7;
     gap: 30px;
     letter-spacing: 0.20px;
-}
-
-.block5{
-    /* padding-top: 90px; */
-    /* background-color: rgb(50, 50, 50); */
-}
-
-.block5_Text{
-    color: #FFF8E7;
-     text-align: center;
-    font-weight: 800;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
-.block5_But{
-text-align: center
-}
-
-.But{
-    gap: 30px;
-    letter-spacing: 0.20px;
-    color: blue;
-    transition: 1s;
-    font-size: 30px;
-    font-weight: 800;
 }
 
 .block6{
@@ -203,64 +157,6 @@ text-align: center
     letter-spacing: 0.20px;
 }
 
-.block8{
-    /* background-color: rgb(50, 50, 50); */
-    padding-top: 90px;
-    display: flex;
-    text-align: center;
-    gap: 190px;
-}
-
-.block8_kub{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
-.block8_kub2{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
-.block8_kub3{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
-.butt{
-        gap: 30px;
-    letter-spacing: 0.20px;
-    color: blue;
-    transition: 1s;
-    font-size: 30px;
-    font-weight: 800;
-}
-
-.buttt{
-    gap: 30px;
-    letter-spacing: 0.20px;
-    color: blue;
-    transition: 1s;
-    font-size: 35px;
-    font-weight: 800;
-}
-
-.block9{
-    padding-top: 90px;
-    /* background-color: rgb(50, 50, 50); */
-    display: flex;
-    justify-content: center;
-    gap: 50px;
-        text-align: center;
-}
-
-.block9_Text{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
 
 .CS{
     font-weight: 800;
@@ -283,9 +179,6 @@ text-align: center
     letter-spacing: 0.20px;
 }
 
-.ZV{
-    list-style: none;
-}
 
 .IM:hover{
     transform: scale(2.0);
