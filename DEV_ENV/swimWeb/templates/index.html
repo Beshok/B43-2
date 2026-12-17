@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Дневник тренировок | swimWeb</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <script src="{% static 'js/script.js' %}" defer></script>
+</head>
+<body>
+    <main>
+        <strong>swimWeb</strong>
+        <h1>Дневник тренировок</h1>
+        <p>Текст этой страницы находится в <code>templates/index.html</code>.</p>
+        <p>Цвет и оформление кнопки задаёт <code>static/css/style.css</code>.</p>
+        <button id="check-js" type="button">Проверить JavaScript</button>
+        <p id="result" role="status"></p>
+    </main>
+</body>
+</html>
