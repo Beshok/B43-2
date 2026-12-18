@@ -15,7 +15,7 @@ position: sticky;
 .Shapka_V{
     padding-left: 950px;
     margin-inline: auto;
-  background-image: url("/images/И.jpg");
+  background-image: url("images/ЛОГ.png");
   background-size: cover; 
   background-repeat: no-repeat;
 }
@@ -108,54 +108,70 @@ position: sticky;
     letter-spacing: 0.20px;
 }
 
-.block3_Text{
-    text-align: center;
-    color: #FFF8E7;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
 .block6{
-    /* background-color: rgb(50, 50, 50); */
-    padding-top: 90px;
-    display: flex;
-    justify-content: center;
-    gap: 190px;
+  padding-top: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
 }
 
+.block6_row {
+  display: flex;
+  justify-content: center;
+  gap: 190px;
+}
 
 .block6_kub{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-    text-align: center;
+  color: aqua;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  letter-spacing: 0.20px;
+  text-align: center;
 }
 
-.block6_kub2{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-    text-align: center;
 
-}
-
-.block6_kub3{
-    color: aqua;
-    gap: 30px;
-    letter-spacing: 0.20px;
-    text-align: center;
+.block7 {
+  padding-top: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
 }
 
-.block7{
-    /* background-color: rgb(50, 50, 50); */
-    padding-top: 90px;
+.block7_row {
+  display: flex;
+  justify-content: center;
+  gap: 190px;
 }
-.block7_kub{
-    text-align: center;
-    color: #FFF8E7;
-    gap: 30px;
-    letter-spacing: 0.20px;
+
+.block7_kub {
+  color: aqua;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  letter-spacing: 0.20px;
+  text-align: center;
 }
+
+.block9{
+padding-top: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.block9_kub {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
 
 
 .CS{
@@ -182,4 +198,28 @@ position: sticky;
 
 .IM:hover{
     transform: scale(2.0);
+}
+
+.table{
+    text-align: center;
+    gap: 30x;
+    letter-spacing: 0.20px;
+    margin: 20px auto
+    
+}
+
+th, td {
+  border: 1px solid #ddd; 
+  padding: 10px 12px;
+  text-align: left;
+}
+
+tr:hover {
+  background-color: blue;
+}
+
+caption {
+  caption-side: top;
+  padding: 8px;
+  font-weight: bold;
 }
