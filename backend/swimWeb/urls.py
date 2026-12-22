@@ -19,12 +19,14 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import path
 
-from . import views
+from main import views
+from account import views as account_views
 
 urlpatterns = [
     path('', views.index, name='index'),
     path('index1.html', views.index),
     path('admin/', admin.site.urls),
+    path('register/', account_views.Register, name="register")
 ]
 
 for prefix, directory in settings.STATICFILES_DIRS:
