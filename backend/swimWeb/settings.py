@@ -80,9 +80,9 @@ from pathlib import Path
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'swim_bd',
+        'NAME': 'BB',
         'USER': 'postgres',
-        'PASSWORD': os.environ['DB_PASSWORD'],
+        'PASSWORD': '4512',
         'HOST': 'localhost',
         'PORT': '5432',
     }
