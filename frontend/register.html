@@ -1,27 +1,100 @@
+{% load static %}
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Регистрация</title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/register.css' %}">
 </head>
+
 <body>
-    <h1>Регистрация</h1>
 
-<form method="post">
-    {% csrf_token %}
+    <div class="RegCont">
 
-    {% if form %}
-        <p>Форма получена</p>
-        {{ form.as_p }}
-    {% else %}
-        <p>Форма не получена</p>
-    {% endif %}
+        <h1>Регистрация</h1>
 
-    <button type="submit">
-        Зарегистрироваться
-    </button>
-</form>
+        <form method="post">
 
+            {% csrf_token %}
+
+            {{ form.non_field_errors }}
+
+            <div class="VV">
+                <label for="{{ form.first_name.id_for_label }}">Имя</label>
+                {{ form.first_name }}
+                {{ form.first_name.errors }}
+            </div>
+
+            <div class="VV">
+                <label for="{{ form.last_name.id_for_label }}">Фамилия</label>
+                {{ form.last_name }}
+                {{ form.last_name.errors }}
+            </div>
+
+            <div class="VV">
+                <label for="{{ form.email.id_for_label }}">Почта</label>
+                {{ form.email }}
+                {{ form.email.errors }}
+            </div>
+
+            <div class="VV">
+                <label for="{{ form.phone.id_for_label }}">Телефон</label>
+                {{ form.phone }}
+                {{ form.phone.errors }}
+            </div>
+
+            <div class="VV">
+                <label for="{{ form.password1.id_for_label }}">Пароль</label>
+                {{ form.password1 }}
+                {{ form.password1.errors }}
+            </div>
+
+            <div class="VV">
+                <label for="{{ form.password2.id_for_label }}">Повторите пароль</label>
+                {{ form.password2 }}
+                {{ form.password2.errors }}
+            </div>
+
+            <button type="submit">
+                Зарегистрироваться
+            </button>
+
+        </form>
+
+    </div>
+<!-- 
+    <div class="Ent">
+
+        <h1>Вход</h1>
+
+        <form method="post">
+
+            {% csrf_token %}
+
+            {{ form.non_field_errors }}
+
+            <div class="VV">
+                <label for="{{ form.email.id_for_label }}">Почта</label>
+                {{ form.email }}
+                {{ form.email.errors }}
+            </div>
+
+            <div class="VV">
+                <label for="{{ form.password1.id_for_label }}">Пароль</label>
+                {{ form.password1 }}
+                {{ form.password1.errors }}
+            </div>
+
+            <button type="submit">
+                Войти
+            </button>
+
+        </form>
+
+    </div> -->
 </body>
 </html>

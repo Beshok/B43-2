@@ -37,6 +37,15 @@ body {
     margin-inline: auto;
 }
 
+a {
+  text-decoration: none;
+  color: #7dd3fc;
+}
+
+a:hover{
+  color: blue;
+}
+
 .Ben{
     display:flex;
     list-style: none;
@@ -51,33 +60,8 @@ body {
     letter-spacing: 0.20px;
 }
 
-.Nig{
-    text-decoration: none;
-    transition: 1s;
-    gap: 30px;
-    letter-spacing: 0.20px;
-
-}
-
-.Nig:hover{
-    color: #FFF8E7;
-}
-
 .Shapka_nav{
     display:flex;
-}
-
-.cc{
-    text-decoration: none;
-    display:flex;
-    font-weight: 900;
-    transition: 1s;
-    gap: 30px;
-    letter-spacing: 0.20px;
-}
-
-.cc:hover{
-    color: aliceblue;
 }
 
 .block2 {
@@ -91,9 +75,6 @@ body {
   justify-content: center;
 }
 
-
-
-
 .A.a{
     font-weight: 900;
     font-size: larger;
@@ -105,12 +86,6 @@ body {
     text-align: center;
 }
 
-.B{
-    gap: 30px;
-    font-weight: 800;
-    letter-spacing: 0.20px;
-}
-
 .block2_Text{
     text-align: center;
     gap: 30px;
@@ -120,8 +95,6 @@ body {
         font-weight: 900;
 
 }
-
-
 
 .block6{
   padding-top: 90px;
@@ -161,7 +134,6 @@ body {
   overflow-wrap: anywhere;
   word-break: break-word;
 }
-
 
 .block7 {
   padding-top: 90px;
@@ -229,8 +201,6 @@ padding-top: 90px;
   flex-wrap: wrap;
 }
 
-
-
 .CS{
     font-weight: 800;
     letter-spacing: 0.20px;
@@ -262,8 +232,7 @@ padding-top: 90px;
   width: 100%;
   max-width: 1100px;
   margin: 40px auto;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(8px);
+  background: rgba(13, 59, 102, 0.85);
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
