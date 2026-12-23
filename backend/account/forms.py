@@ -9,5 +9,5 @@ class RegisterForm(BaseUserCreationForm):
             "first_name",
             "last_name",
             "email",
-            'phone'
+            "phone"
         ]
