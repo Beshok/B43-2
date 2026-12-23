@@ -10,9 +10,6 @@ h1, h2, .A.a {
   color: #e0f2fe;
 }
 
-.A.b {
-  color: #7dd3fc;
-}
 
 body {
   color: #e0f2fe;
@@ -43,7 +40,7 @@ a {
 }
 
 a:hover{
-  color: blue;
+  color: blue ;
 }
 
 .Ben{
@@ -87,13 +84,14 @@ a:hover{
 }
 
 .block2_Text{
-    text-align: center;
-    gap: 30px;
-    letter-spacing: 0.20px;
-    color: #ffffff;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
-        font-weight: 900;
-
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+  background: rgba(0, 25, 40, 0.4);
+  border-radius: 8px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .block6{
