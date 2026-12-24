@@ -23,3 +23,26 @@ class Users(AbstractBaseUser):
     class Meta:
         managed = False
         db_table = 'users'
+
+
+class Booking(models.Model):
+    id_bookings = models.AutoField(primary_key=True)
+    id_users = models.IntegerField()
+    id_schedule = models.IntegerField()
+    status = models.CharField(max_length=20)
+
+    class Meta:
+        managed = False
+        db_table = 'bookings'
+
+
+class Schedule(models.Model):
+    id_schedule = models.AutoField(primary_key=True)
+    trainer_id = models.IntegerField()
+    date = models.DateField()
+    start_time = models.TimeField()
+    end_time = models.TimeField()
+
+    class Meta:
+        managed = False
+        db_table = 'schedule'

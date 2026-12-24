@@ -143,5 +143,5 @@ MAILERS = {
 AUTH_USER_MODEL = "account.Users"
 
 LOGIN_URL = "/login/"
-LOGIN_REDIRECT_URL = "/"
+LOGIN_REDIRECT_URL = "profile"
 LOGOUT_REDIRECT_URL = ""

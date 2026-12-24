@@ -33,9 +33,18 @@
                     <li class="c">
                         <a href="#AK">Акции</a>
                     </li>
+                    {% if user.is_authenticated %}
+                    <li class="c">
+                        <a href="{% url 'profile' %}">Профиль</a>
+                    </li>
+                    {% else %}
                     <li class="c">
                         <a href="{% url 'register' %}">Регистрация</a>
                     </li>
+                    <li class="c">
+                        <a href="{% url 'login' %}">Войти</a>
+                    </li>
+                    {% endif %}
 
                 </ul>
             </nav>

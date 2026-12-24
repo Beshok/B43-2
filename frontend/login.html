@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход | Скат</title>
+    <link rel="stylesheet" href="{% static 'css/register.css' %}">
+    <link rel="stylesheet" href="{% static 'css/account.css' %}">
+</head>
+<body>
+    <main class="RegCont">
+        <a class="club" href="{% url 'index' %}">
+            <img src="{% static 'images/ЛОГ.png' %}" alt="">
+            Плавательный клуб «Скат»
+        </a>
+
+        <h1>Вход в личный кабинет</h1>
+        <form method="post">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ next }}">
+            <div class="VV">
+                <label for="{{ form.username.id_for_label }}">Почта</label>
+                {{ form.username }}
+            </div>
+            <div class="VV">
+                <label for="{{ form.password.id_for_label }}">Пароль</label>
+                {{ form.password }}
+            </div>
+            {% if form.errors %}
+                <p class="error" role="alert">Проверьте почту и пароль и попробуйте ещё раз.</p>
+            {% endif %}
+            <button type="submit">Войти</button>
+        </form>
+        <p class="signup">Нет аккаунта? <a href="{% url 'register' %}">Зарегистрироваться</a></p>
+    </main>
+</body>
+</html>

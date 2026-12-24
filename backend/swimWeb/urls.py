@@ -28,7 +28,8 @@ urlpatterns = [
     path('index1.html', views.index),
     path('admin/', admin.site.urls),
     path('register/', account_views.Register, name='register'),
-    path('login/', LoginView.as_view(template_name = 'login.html'), name ='login')
+    path('login/', LoginView.as_view(template_name = 'login.html'), name ='login'),
+    path('profile/', account_views.Profile, name='profile'),
 ]
 
 for prefix, directory in settings.STATICFILES_DIRS:
