@@ -3,21 +3,32 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мой профиль | Скат</title>
-    <link rel="stylesheet" href="{% static 'css/register.css' %}">
     <link rel="stylesheet" href="{% static 'css/account.css' %}">
+    <link rel="shortcut icon" href="{% static 'images/favicon.png' %}" type="image/x-icon">
 </head>
 <body>
-    <main class="RegCont profile">
-        <a class="club" href="{% url 'index' %}">
-            <img src="{% static 'images/ЛОГ.png' %}" alt="">
-            Плавательный клуб «Скат»
-        </a>
+<div class="Gred">
 
-        <h1>{{ person.first_name }} {{ person.last_name }}</h1>
-        <p>{{ person.email }}</p>
+    <header class="Shapka">
+        <div class="Shapka_V">
+            <nav class="Shapka_nav">
+                <a class="club" href="{% url 'index' %}">
+                    <img src="{% static 'images/ЛОГ.png' %}" alt="Скат">
+                </a>
+                <div class="c">
+                    <a href="{% url 'index' %}">На main</a>
+                </div>
+                <div class="c user-info">
+                    <div>{{ person.first_name }} {{ person.last_name }}</div>
+                    <div>{{ person.email }}</div>
+                </div>
+            </nav>
+        </div>
+    </header>
 
+    <main class="profile-section">
         <h2>Мои тренировки</h2>
         {% for training in trainings %}
             <div class="training">
@@ -30,10 +41,53 @@
                 {% endif %}
             </div>
         {% empty %}
-            <p>У вас пока нет тренировок.</p>
+            <p class="no-trainings">У вас пока нет тренировок.</p>
         {% endfor %}
-
-        <a class="home" href="{% url 'index' %}">На главную</a>
     </main>
+
+    <table class="table">
+        <thead>
+            <tr class="top-info">
+                <th colspan="7">Неделя 01-07 &nbsp;&nbsp;&nbsp; Тренер:</th>
+            </tr>
+            <tr class="days">
+                <th>Понедельник</th>
+                <th>Вторник</th>
+                <th>Среда</th>
+                <th>Четверг</th>
+                <th>Пятница</th>
+                <th>Суббота</th>
+                <th>Воскресенье</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr>
+                <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr class="break">
+                <td colspan="7">Перерыв</td>
+            </tr>
+            <tr>
+                <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr>
+                <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr class="break">
+                <td colspan="7">Перерыв</td>
+            </tr>
+            <tr>
+                <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr>
+                <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
 </body>
 </html>

@@ -21,7 +21,7 @@ def Register(request):
 def Profile(request):
     bookings = Booking.objects.filter(id_users=request.user.pk).exclude(status="cancelled")
     schedule_ids = bookings.values_list("id_schedule", flat=True)
-    trainings = Schedule.objects.filter(id_schedule_in=schedule_ids).order_by("date", "start_time")
+    trainings = Schedule.objects.filter(id_schedule__in=schedule_ids).order_by("date", "start_time")
 
     trainer_ids = [training.trainer_id for training in trainings]
     trainers = Users.objects.filter(role="trainer").only("first_name", "last_name").in_bulk(trainer_ids)

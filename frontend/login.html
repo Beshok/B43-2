@@ -10,11 +10,6 @@
 </head>
 <body>
     <main class="RegCont">
-        <a class="club" href="{% url 'index' %}">
-            <img src="{% static 'images/ЛОГ.png' %}" alt="">
-            Плавательный клуб «Скат»
-        </a>
-
         <h1>Вход в личный кабинет</h1>
         <form method="post">
             {% csrf_token %}

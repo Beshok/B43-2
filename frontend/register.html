@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Регистрация</title>
+    <title>Регистрация  | Скат</title>
 
     <link rel="stylesheet"
           href="{% static 'css/register.css' %}">
@@ -66,35 +66,5 @@
         </form>
 
     </div>
-<!-- 
-    <div class="Ent">
-
-        <h1>Вход</h1>
-
-        <form method="post">
-
-            {% csrf_token %}
-
-            {{ form.non_field_errors }}
-
-            <div class="VV">
-                <label for="{{ form.email.id_for_label }}">Почта</label>
-                {{ form.email }}
-                {{ form.email.errors }}
-            </div>
-
-            <div class="VV">
-                <label for="{{ form.password1.id_for_label }}">Пароль</label>
-                {{ form.password1 }}
-                {{ form.password1.errors }}
-            </div>
-
-            <button type="submit">
-                Войти
-            </button>
-
-        </form>
-
-    </div> -->
 </body>
 </html>
