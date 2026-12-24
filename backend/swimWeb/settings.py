@@ -80,9 +80,9 @@ from pathlib import Path
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'BB',
+        'NAME': 'swim_bd',
         'USER': 'postgres',
-        'PASSWORD': '4512',
+        'PASSWORD': os.environ["DB_PASSWORD"],
         'HOST': 'localhost',
         'PORT': '5432',
     }
@@ -142,6 +142,6 @@ MAILERS = {
 
 AUTH_USER_MODEL = "account.Users"
 
-LOGIN_URL = "login"
+LOGIN_URL = "/login/"
 LOGIN_REDIRECT_URL = "profile"
-LOGOUT_REDIRECT_URL = "login"
+LOGOUT_REDIRECT_URL = ""

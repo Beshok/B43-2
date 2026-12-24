@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мой профиль | Скат</title>
+    <link rel="stylesheet" href="{% static 'css/register.css' %}">
+    <link rel="stylesheet" href="{% static 'css/account.css' %}">
+</head>
+<body>
+    <main class="RegCont profile">
+        <a class="club" href="{% url 'index' %}">
+            <img src="{% static 'images/ЛОГ.png' %}" alt="">
+            Плавательный клуб «Скат»
+        </a>
+
+        <h1>{{ person.first_name }} {{ person.last_name }}</h1>
+        <p>{{ person.email }}</p>
+
+        <h2>Мои тренировки</h2>
+        {% for training in trainings %}
+            <div class="training">
+                <strong>{{ training.date|date:"d.m.Y" }}</strong>
+                <span>{{ training.start_time|time:"H:i" }} – {{ training.end_time|time:"H:i" }}</span>
+                {% if training.trainer %}
+                    <span>Тренер — {{ training.trainer.first_name }} {{ training.trainer.last_name }}</span>
+                {% else %}
+                    <span>Тренер не указан</span>
+                {% endif %}
+            </div>
+        {% empty %}
+            <p>У вас пока нет тренировок.</p>
+        {% endfor %}
+
+        <a class="home" href="{% url 'index' %}">На главную</a>
+    </main>
+</body>
+</html>
